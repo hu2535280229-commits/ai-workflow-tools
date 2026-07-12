@@ -7,6 +7,16 @@ description: 在本地文件夹中建立图片和视频素材索引，并根据�
 
 这个 skill 只读取用户指定的本地媒体目录，不移动、改名、覆盖或上传原始素材。
 
+## 安装依赖
+
+如果用户是从 `ai-workflow-tools` 仓库安装，优先运行仓库根目录的 `install.sh --yes`；它会把本 skill 安装到 `$CODEX_HOME/skills`，并在 macOS/Linux 上通过可用的包管理器安装 `ffmpeg` 和 `ffprobe`。如果用户只用 GitHub skill 安装器下载了本目录，需要单独确认：
+
+```bash
+command -v ffmpeg && command -v ffprobe
+```
+
+缺少 FFmpeg 时，先安装它再进行视频预览；不要把 FFmpeg 二进制复制进 skill 目录，也不要把媒体索引或原始素材提交到 GitHub。
+
 ## 工作流程
 
 ### 1. 确认素材根目录
