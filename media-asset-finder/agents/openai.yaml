@@ -1,0 +1,7 @@
+interface:
+  display_name: "Media Asset Finder"
+  short_description: "Find local video and image assets by description"
+  default_prompt: "Use $media-asset-finder to find the best local video and image assets for this edit."
+
+policy:
+  allow_implicit_invocation: true
